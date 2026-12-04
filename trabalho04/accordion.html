@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Portal Acadêmico - Menu Lateral com Accordion</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <main id="content" class="py-4">
+    <div class="container-fluid px-4">
+      <div class="row g-4">
+        <aside class="col-md-4 col-lg-3">
+          <h2 class="h5 mb-3">Menu Lateral</h2>
+
+          <div class="accordion" id="menuLateral">
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="headingPainel">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePainel" aria-expanded="true" aria-controls="collapsePainel">
+                  Início e Perfil
+                </button>
+              </h3>
+              <div id="collapsePainel" class="accordion-collapse collapse show" aria-labelledby="headingPainel" data-bs-parent="#menuLateral">
+                <div class="accordion-body py-2">
+                  <nav class="nav flex-column">
+                    <a class="nav-link px-0 py-1" href="#visao-geral">Visão Geral</a>
+                    <a class="nav-link px-0 py-1" href="#meus-dados">Meus Dados</a>
+                    <a class="nav-link px-0 py-1" href="#notificacoes">Notificações</a>
+                    <a class="nav-link px-0 py-1" href="#seguranca">Segurança</a>
+                  </nav>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="headingDisciplinas">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseDisciplinas" aria-expanded="false" aria-controls="collapseDisciplinas">
+                  Disciplinas
+                </button>
+              </h3>
+              <div id="collapseDisciplinas" class="accordion-collapse collapse" aria-labelledby="headingDisciplinas" data-bs-parent="#menuLateral">
+                <div class="accordion-body py-2">
+                  <nav class="nav flex-column">
+                    <a class="nav-link px-0 py-1" href="#web-ii">Desenvolvimento Web II</a>
+                    <a class="nav-link px-0 py-1" href="#banco-dados">Banco de Dados</a>
+                    <a class="nav-link px-0 py-1" href="#engenharia">Engenharia de Software</a>
+                    <a class="nav-link px-0 py-1" href="#redes">Redes de Computadores</a>
+                  </nav>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="headingAtividades">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAtividades" aria-expanded="false" aria-controls="collapseAtividades">
+                  Atividades e Trabalhos
+                </button>
+              </h3>
+              <div id="collapseAtividades" class="accordion-collapse collapse" aria-labelledby="headingAtividades" data-bs-parent="#menuLateral">
+                <div class="accordion-body py-2">
+                  <nav class="nav flex-column">
+                    <a class="nav-link px-0 py-1" href="#trabalho-01">Trabalho 01 - Grid</a>
+                    <a class="nav-link px-0 py-1" href="#trabalho-02">Trabalho 02 - Tabelas</a>
+                    <a class="nav-link px-0 py-1" href="#trabalho-03">Trabalho 03 - Formulários</a>
+                    <a class="nav-link px-0 py-1" href="#trabalho-04">Trabalho 04 - Accordion</a>
+                  </nav>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="headingBiblioteca">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBiblioteca" aria-expanded="false" aria-controls="collapseBiblioteca">
+                  Biblioteca Digital
+                </button>
+              </h3>
+              <div id="collapseBiblioteca" class="accordion-collapse collapse" aria-labelledby="headingBiblioteca" data-bs-parent="#menuLateral">
+                <div class="accordion-body py-2">
+                  <nav class="nav flex-column">
+                    <a class="nav-link px-0 py-1" href="#apostilas">Apostilas em PDF</a>
+                    <a class="nav-link px-0 py-1" href="#videos">Vídeos de Apoio</a>
+                    <a class="nav-link px-0 py-1" href="#artigos">Artigos Recomendados</a>
+                  </nav>
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header" id="headingSecretaria">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSecretaria" aria-expanded="false" aria-controls="collapseSecretaria">
+                  Secretaria e Suporte
+                </button>
+              </h3>
+              <div id="collapseSecretaria" class="accordion-collapse collapse" aria-labelledby="headingSecretaria" data-bs-parent="#menuLateral">
+                <div class="accordion-body py-2">
+                  <nav class="nav flex-column">
+                    <a class="nav-link px-0 py-1" href="#requerimentos">Requerimentos</a>
+                    <a class="nav-link px-0 py-1" href="#calendario">Calendário Acadêmico</a>
+                    <a class="nav-link px-0 py-1" href="#suporte">Fale Conosco</a>
+                  </nav>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <section id="visao-geral" class="col-md-8 col-lg-9">
+          <p>conteudo</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

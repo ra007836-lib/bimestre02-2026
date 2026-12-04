@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Cadastro de Fornecedores - Formulário</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+
+  <main id="content" class="py-4">
+    <div class="container-fluid px-4">
+      <h1 class="h3 mb-4">Cadastro de Fornecedores</h1>
+
+      <form action="#" method="post" class="row g-3">
+        <div class="col-md-4">
+          <label for="campo-fantasia" class="form-label">Nome Fantasia ou primeiro nome</label>
+          <input type="text" class="form-control" id="campo-fantasia" name="nome_fantasia">
+        </div>
+
+        <div class="col-md-4">
+          <label for="campo-razao" class="form-label">Razão</label>
+          <input type="text" class="form-control" id="campo-razao" name="razao_social">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-cnpj" class="form-label">CNPJ</label>
+          <input type="text" class="form-control" id="campo-cnpj" name="documento_cnpj" placeholder="00.000.000/0000-00">
+        </div>
+
+        <div class="col-md-2">
+          <span class="form-label d-block">Pessoa</span>
+          <div class="pt-1">
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="tipo_pessoa" id="pessoa-fisica" value="fisica">
+              <label class="form-check-label" for="pessoa-fisica">Física</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="tipo_pessoa" id="pessoa-juridica" value="juridica">
+              <label class="form-check-label" for="pessoa-juridica">Jurídica</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <label for="campo-logradouro" class="form-label">Endereço</label>
+          <input type="text" class="form-control" id="campo-logradouro" name="logradouro">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-bairro" class="form-label">Bairro</label>
+          <input type="text" class="form-control" id="campo-bairro" name="bairro_empresa">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-municipio" class="form-label">Cidade</label>
+          <input type="text" class="form-control" id="campo-municipio" name="municipio">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-uf" class="form-label">Estado</label>
+          <select id="campo-uf" name="uf" class="form-select">
+            <option value="AC">Acre</option>
+            <option value="AL">Alagoas</option>
+            <option value="AP">Amapá</option>
+            <option value="AM">Amazonas</option>
+            <option value="BA">Bahia</option>
+            <option value="CE">Ceará</option>
+            <option value="DF">Distrito Federal</option>
+            <option value="ES">Espírito Santo</option>
+            <option value="GO">Goiás</option>
+            <option value="MA">Maranhão</option>
+            <option value="MT">Mato Grosso</option>
+            <option value="MS">Mato Grosso do Sul</option>
+            <option value="MG" selected>Minas Gerais</option>
+            <option value="PA">Pará</option>
+            <option value="PB">Paraíba</option>
+            <option value="PR">Paraná</option>
+            <option value="PE">Pernambuco</option>
+            <option value="PI">Piauí</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="RN">Rio Grande do Norte</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="RO">Rondônia</option>
+            <option value="RR">Roraima</option>
+            <option value="SC">Santa Catarina</option>
+            <option value="SP">São Paulo</option>
+            <option value="SE">Sergipe</option>
+            <option value="TO">Tocantins</option>
+          </select>
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-cep" class="form-label">CEP</label>
+          <input type="text" class="form-control" id="campo-cep" name="codigo_cep" placeholder="00000-000">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-fone" class="form-label">Telefone</label>
+          <input type="tel" class="form-control" id="campo-fone" name="fone_fixo">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-cel" class="form-label">Celular</label>
+          <input type="tel" class="form-control" id="campo-cel" name="fone_celular">
+        </div>
+
+        <div class="col-md-2">
+          <label for="campo-fax" class="form-label">Fax</label>
+          <input type="tel" class="form-control" id="campo-fax" name="fone_fax">
+        </div>
+
+        <div class="col-md-3">
+          <label for="campo-responsavel" class="form-label">Contato</label>
+          <input type="text" class="form-control" id="campo-responsavel" name="pessoa_contato">
+        </div>
+
+        <div class="col-md-3">
+          <label for="campo-email" class="form-label">E-mail</label>
+          <input type="email" class="form-control" id="campo-email" name="endereco_email">
+        </div>
+
+        <div class="col-md-6">
+          <span class="form-label d-block">Tipo de empresa</span>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="enquadramento" id="porte-mpe" value="mpe">
+            <label class="form-check-label" for="porte-mpe">MICRO EMPRESAS / EMPRESAS DE PEQUENO PORTE</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="enquadramento" id="porte-geral" value="geral">
+            <label class="form-check-label" for="porte-geral">DEMAIS FORMAS DE CONSTITUIÇÃO</label>
+          </div>
+        </div>
+
+        <div class="col-md-6 d-flex align-items-end">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="aviso-licitacoes" name="aviso_licitacoes" checked>
+            <label class="form-check-label" for="aviso-licitacoes">
+              Receber e-mails de aviso sobre novas licitações
+            </label>
+          </div>
+        </div>
+
+        <div class="col-md-9 d-flex align-items-center">
+          <p class="mb-0 small text-secondary">
+            ATENÇÃO: Este cadastro não substitui o cadastro de fornecedores do município de São Sebastião do Paraíso
+          </p>
+        </div>
+
+        <div class="col-md-3 text-md-end">
+          <button type="submit" class="btn btn-primary">Salvar cadastro</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
